@@ -26,6 +26,8 @@
   .card p {
     font-size: 14px;
     margin: 10px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
   }
   
   .card button {
@@ -35,9 +37,11 @@
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
+    margin: 3px;
   }
   
   .card button:hover {
     background-color: #1d4ed8;
   }
+  
   

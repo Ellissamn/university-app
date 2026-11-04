@@ -2,15 +2,73 @@
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #f1f5f9;
 }
+
 .container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.container h2 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* Recherche et ajout */
+.student-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.student-controls input {
+  width: 300px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.student-controls button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.student-controls button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Liste des étudiants */
+.students-list {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: flex-start;
   gap: 25px;
-  padding: 30px 20px;
+}
+
+/* Compteur */
+.counter {
+  text-align: center;
+  padding: 20px;
+}
+
+.counter button {
+  padding: 8px 15px;
+  cursor: pointer;
 }
