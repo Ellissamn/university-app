@@ -9,8 +9,9 @@ body {
   background-color: #f1f5f9;
 }
 
+css
 .container {
-  max-width: 1200px;
+  max-width: 1500px;
   margin: auto;
   padding: 30px 20px;
 }
@@ -21,7 +22,7 @@ body {
   margin-bottom: 25px;
 }
 
-/* Recherche et ajout */
+/* Recherche */
 .student-controls {
   display: flex;
   justify-content: center;
@@ -39,27 +40,15 @@ body {
   font-size: 15px;
 }
 
-.student-controls button {
-  background-color: #2563eb;
-  color: white;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-.student-controls button:hover {
-  background-color: #1d4ed8;
-}
-
 /* Liste des étudiants */
 .students-list {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
   gap: 25px;
+  margin-top: 30px;
 }
 
 /* Compteur */
@@ -71,4 +60,20 @@ body {
 .counter button {
   padding: 8px 15px;
   cursor: pointer;
+}
+
+/* Liste des étudiants : tous sur la même ligne */
+.students-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;        /* jamais de retour à la ligne */
+  align-items: stretch;
+  gap: 25px;
+  margin-top: 30px;
+  padding: 10px 5px 20px;
+  overflow-x: auto;         /* défilement horizontal si besoin */
+}
+
+.students-grid > .card {
+  flex: 0 0 280px;          /* largeur fixe, ne se rétrécit pas */
 }
