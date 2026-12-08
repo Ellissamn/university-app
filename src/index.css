@@ -109,3 +109,19 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+html,
+body,
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+body {
+  display: block;
+  min-width: 320px;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+}
